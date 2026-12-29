@@ -1,5 +1,5 @@
 import math
-"""a = float(input("donner un nombre :"))
+a = float(input("donner un nombre :"))
 if (a % 2) == 0 :
     print(" a est un nombre pair ")
 else :
@@ -9,7 +9,7 @@ note = float(input("entrer un note :"))
 if note >= 10 :
      print("vous avez réussit")
 else :
-    print("vous avez échoué") """
+    print("vous avez échoué") 
     
 note = float(input("enter un note :"))
 
